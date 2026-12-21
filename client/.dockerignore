@@ -1,0 +1,17 @@
+# Exclude local dependencies, builds, screenshots and credentials.
+**
+!package.json
+!package-lock.json
+!index.html
+!tsconfig.json
+!vite.config.ts
+!playwright.config.ts
+!src/
+!src/**
+!public/
+!public/**
+!e2e/
+!e2e/**
+!nginx.conf.template
+**/.env
+**/.env.*

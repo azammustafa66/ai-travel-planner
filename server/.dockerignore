@@ -1,0 +1,13 @@
+# Only dependency files and application source belong in the build context.
+**
+!pyproject.toml
+!uv.lock
+!.python-version
+!app/
+!app/**
+**/__pycache__/
+**/*.py[cod]
+**/.env
+**/.env.*
+**/*.db*
+**/*.sqlite*
