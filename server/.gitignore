@@ -1,0 +1,24 @@
+# Python environments and local tooling
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+.ruff_cache/
+.DS_Store
+
+# Local credentials
+.env
+.env.*
+!.env.example
+
+# Local trip data, including SQLite journals
+/data/*
+!/data/.gitkeep
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*

@@ -1,0 +1,5 @@
+{
+  "python.defaultInterpreterPath": "${workspaceFolder}/server/.venv",
+  "python.analysis.extraPaths": ["${workspaceFolder}/server"],
+  "python.testing.cwd": "${workspaceFolder}/server"
+}
