@@ -1,0 +1,202 @@
+{
+  "destination": "Goa",
+  "accommodation": {
+    "name": "Example Inn",
+    "accommodation_type": "hotel",
+    "location": "Goa",
+    "min_price_per_night": "2800",
+    "max_price_per_night": "3500",
+    "currency": "INR",
+    "taxes_included": true,
+    "price_status": "estimated",
+    "researched_at": "2026-12-21T09:29:53.013165Z",
+    "sources": [
+      "https://example.org/Hotels"
+    ],
+    "rating": null,
+    "review_count": null,
+    "amenities": [],
+    "booking_url": null
+  },
+  "transport": {
+    "outbound": {
+      "legs": [
+        {
+          "transport_mode": "train",
+          "operator": null,
+          "origin": "Bangalore",
+          "destination": "Goa",
+          "departure_time": null,
+          "arrival_time": null,
+          "duration_minutes": 420.0,
+          "travel_class": null,
+          "stops": null,
+          "min_price": "1500",
+          "max_price": "2200",
+          "currency": "INR",
+          "price_status": "estimated",
+          "researched_at": "2026-12-21T09:29:53.015256Z",
+          "booking_url": null,
+          "sources": [
+            "https://example.org/Transport"
+          ]
+        }
+      ]
+    },
+    "inbound": {
+      "legs": [
+        {
+          "transport_mode": "train",
+          "operator": null,
+          "origin": "Goa",
+          "destination": "Bangalore",
+          "departure_time": null,
+          "arrival_time": null,
+          "duration_minutes": 420.0,
+          "travel_class": null,
+          "stops": null,
+          "min_price": "1500",
+          "max_price": "2200",
+          "currency": "INR",
+          "price_status": "estimated",
+          "researched_at": "2026-12-21T09:29:53.015256Z",
+          "booking_url": null,
+          "sources": [
+            "https://example.org/Transport"
+          ]
+        }
+      ]
+    }
+  },
+  "activities": [
+    {
+      "name": "Maritime exhibit",
+      "category": "museum",
+      "location": "Goa",
+      "description": "A fictional harbor history collection.",
+      "duration_minutes": 90,
+      "min_price": "6",
+      "max_price": "8",
+      "currency": "USD",
+      "rating": null,
+      "booking_required": null,
+      "opening_hours": [
+        {
+          "weekdays": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "opens": "10:00:00",
+          "closes": "18:00:00"
+        }
+      ],
+      "preferred_time": null,
+      "weather_dependent": false,
+      "difficulty": null,
+      "minimum_age": null,
+      "accessibility": null,
+      "researched_at": "2026-12-21T09:29:53.010897Z",
+      "sources": [
+        "https://example.org/Activities"
+      ]
+    }
+  ],
+  "days": [
+    {
+      "day": 1,
+      "summary": "Check in and visit the maritime exhibit.",
+      "visits": [
+        {
+          "activity": 0,
+          "start": "15:00:00"
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "summary": "Breakfast and return train to Bangalore.",
+      "visits": []
+    }
+  ],
+  "budget": {
+    "currency": "INR",
+    "expenses": [
+      {
+        "category": "accommodation",
+        "currency": "INR",
+        "original_min": "2800",
+        "original_max": "3500",
+        "converted_min": "2800",
+        "converted_max": "3500"
+      },
+      {
+        "category": "outbound",
+        "currency": "INR",
+        "original_min": "1500",
+        "original_max": "2200",
+        "converted_min": "1500",
+        "converted_max": "2200"
+      },
+      {
+        "category": "return",
+        "currency": "INR",
+        "original_min": "1500",
+        "original_max": "2200",
+        "converted_min": "1500",
+        "converted_max": "2200"
+      },
+      {
+        "category": "Maritime exhibit",
+        "currency": "USD",
+        "original_min": "6",
+        "original_max": "8",
+        "converted_min": "480",
+        "converted_max": "640"
+      },
+      {
+        "category": "food estimate",
+        "currency": "INR",
+        "original_min": "2400",
+        "original_max": "2400",
+        "converted_min": "2400",
+        "converted_max": "2400"
+      },
+      {
+        "category": "other daily expenses",
+        "currency": "INR",
+        "original_min": "700",
+        "original_max": "700",
+        "converted_min": "700",
+        "converted_max": "700"
+      }
+    ],
+    "rates": [
+      {
+        "base": "USD",
+        "quote": "INR",
+        "date": "2025-04-01",
+        "rate": "80"
+      }
+    ],
+    "total_min": "9380",
+    "total_max": "11640",
+    "limit": "18000",
+    "within_budget": true
+  },
+  "warnings": [
+    "Prices are estimates. Recheck fares, taxes and availability before booking.",
+    "Dates are flexible. Confirm weekday opening hours and schedules.",
+    "Confirm outbound departure and connection times.",
+    "Confirm return departure and connection times."
+  ],
+  "sources": [
+    "https://example.org/Activities",
+    "https://example.org/Hotels",
+    "https://example.org/Transport"
+  ]
+}

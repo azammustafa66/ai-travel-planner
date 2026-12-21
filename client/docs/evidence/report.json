@@ -1,0 +1,58 @@
+{
+  "contract": "See ../design.md for the travel planner layout and content states. The implementation adapts the MotionSites Wandor design with local landmark illustration and React Bits FadeContent.",
+  "targetViewports": [
+    "1440x900",
+    "390x844"
+  ],
+  "accessibility": {
+    "status": "pass",
+    "evidence": "Playwright confirmed visible first keyboard focus, Escape closing the history dialog, labeled controls, and final opacity of 1 with reduced motion at both viewports. Chrome accessibility snapshot exposed the main heading and labeled trip fields. These are targeted checks, not a full accessibility audit."
+  },
+  "responsive": {
+    "status": "pass",
+    "evidence": "At both target viewport sizes the default planner including the sample button fits vertically. Playwright confirmed no horizontal overflow on the planner, preferences, exact dates and sample itinerary. Screenshots inspected."
+  },
+  "contentStates": {
+    "loading": {
+      "status": "pass",
+      "evidence": "Delayed API response shows Researching status and disables Plan my trip."
+    },
+    "empty": {
+      "status": "pass",
+      "evidence": "My trips displays No trips saved yet, with a description and a close action."
+    },
+    "error": {
+      "status": "pass",
+      "evidence": "503 preserves the trip description and offers recovery instructions. Failed research offers Retry. 409 prompts Reload trip before another decision."
+    },
+    "partial": {
+      "status": "pass",
+      "evidence": "Tests verified missing detail prompts and a draft with Review the budget issue. Revision remains available while approval is withheld."
+    },
+    "success": {
+      "status": "pass",
+      "evidence": "Browser test followed the real FastAPI workflow using fictional provider responses, approved an itinerary, and loaded it from SQLite again after refreshing."
+    },
+    "permission": {
+      "status": "not-applicable",
+      "reason": "The local app requires no browser permissions or user authentication. Provider keys are configured on the server."
+    }
+  },
+  "renderedEvidence": [
+    {
+      "viewport": "1440x900",
+      "artifact": "1440x900.png",
+      "observation": "Centered form with all default inputs and submit action visible against illustrated landmarks."
+    },
+    {
+      "viewport": "390x844",
+      "artifact": "390x844.png",
+      "observation": "Compact two-column form adapts to the phone viewport, with interest buttons wrapping and the sample button visible."
+    },
+    {
+      "viewport": "390x844",
+      "artifact": "sample-390.png",
+      "observation": "Sample report has distinct headings and readable day, stay, transportation and group cost sections in one scrolling column."
+    }
+  ]
+}
